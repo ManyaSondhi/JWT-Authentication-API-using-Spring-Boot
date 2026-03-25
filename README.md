@@ -93,7 +93,7 @@ http://localhost:8080/api/hello
 
 ## ▶️ How to Run
 
-git clone https://github.com/your-username/jwt-auth-api.git
+git clone https://github.com/ManyaSondhi/jwt-auth-api.git
 
 cd jwt-auth-api
 mvn spring-boot:run
